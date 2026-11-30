@@ -41,3 +41,6 @@ next-env.d.ts
 /backend/__pycache__/
 /backend/venv/
 /backend/*.pyc
+
+# Ventas: piezas con precios, comisiones o nombres de contactos (el repo es público)
+/ventas/privado/
